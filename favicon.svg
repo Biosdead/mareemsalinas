@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <defs>
+        <linearGradient id="vice-summer" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ff149d"/>
+            <stop offset="0.48" stop-color="#ff4fc3"/>
+            <stop offset="1" stop-color="#29dfff"/>
+        </linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="14" fill="url(#vice-summer)"/>
+    <g fill="none" stroke="#ffe66d" stroke-linecap="round" stroke-width="4">
+        <path d="M32 10v7"/>
+        <path d="M32 47v7"/>
+        <path d="M10 32h7"/>
+        <path d="M47 32h7"/>
+        <path d="m16.5 16.5 5 5"/>
+        <path d="m42.5 42.5 5 5"/>
+        <path d="m47.5 16.5-5 5"/>
+        <path d="m21.5 42.5-5 5"/>
+    </g>
+    <circle cx="32" cy="32" r="13" fill="#ffe66d"/>
+    <circle cx="27.5" cy="28" r="2" fill="#241437"/>
+    <circle cx="36.5" cy="28" r="2" fill="#241437"/>
+    <path d="M26 35c3.2 3.2 8.8 3.2 12 0" fill="none" stroke="#241437" stroke-linecap="round" stroke-width="3"/>
+</svg>
